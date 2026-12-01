@@ -1,0 +1,34 @@
+/* Engineering handbook detail treatments shared by its chapters. */
+.eng-handbook { min-width: 0; }
+.eng-handbook .eng-figure { margin: 1rem 0; }
+.eng-handbook .eng-figure > a { display: block; border: 1px solid var(--line, #d7d9c9); border-radius: 14px; overflow: hidden; background: #fff; }
+.eng-handbook .eng-figure img { display: block; width: 100%; height: auto; }
+.eng-handbook .eng-figure figcaption { margin: .45rem .2rem 0; font-size: .92rem; color: var(--muted, #4e6258); }
+.eng-handbook .eng-cover { max-width: 850px; margin: 0 auto; }
+.eng-handbook .eng-directory .hub-card { display: flex; flex-direction: column; gap: .35rem; text-decoration: none; }
+.eng-directory .hub-card strong { color: var(--ink, #233a33); }
+.eng-directory .hub-card span { color: var(--muted, #4e6258); font-size: .93rem; font-weight: 400; }
+.eng-handbook .eng-section { min-width: 0; scroll-margin-top: 1rem; }
+.eng-section > :is(p, ul) { max-width: 90ch; }
+.eng-section > p + p, .eng-section > .table-wrap + p { margin-top: .75rem; }
+.eng-handbook .eng-table { max-width: 100%; overflow-x: auto; }
+.eng-table caption { padding: .4rem 0 .6rem; color: var(--muted, #4e6258); text-align: left; font-size: .85rem; font-weight: 600; }
+.eng-table table { width: 100%; border-collapse: collapse; text-align: left; }
+.eng-table tbody th, .eng-table td { vertical-align: top; }
+.eng-table tbody th { font-weight: 600; }
+.eng-table table tr[id] { scroll-margin-top: 1rem; }
+.eng-table tr:target { outline: 2px solid #627b50; outline-offset: -2px; }
+.eng-table tr[id] th { white-space: nowrap; }
+.eng-trace { display: flex; align-items: baseline; flex-wrap: wrap; gap: .4rem .6rem; padding: .75rem 1rem; }
+.eng-trace a { white-space: nowrap; }
+.eng-handbook .eng-pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; }
+@media (max-width: 650px) {
+  .eng-table table { min-width: 31rem; }
+  .eng-table th, .eng-table td { font-size: .92rem; }
+}
+@media print {
+  .eng-handbook .eng-pager, .eng-handbook .eng-onpage { display: none; }
+  .eng-table { overflow: visible !important; }
+  .eng-table table { min-width: 0; }
+  .eng-table tr, .eng-figure { break-inside: avoid; }
+}

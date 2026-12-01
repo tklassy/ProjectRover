@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b8c4a9">
+  <meta name="description" content="Suggest an improvement for Project Rover and follow dated suggestions reviewed by the owner.">
+  <title>Suggestions | Project Rover</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="suggestions.css">
+  <script src="workspace.js" defer></script>
+  <script src="suggestion-public-key.js" defer></script>
+  <script src="data/reviewed-suggestions.js" defer></script>
+  <script src="suggestions.js" defer></script>
+  <script src="suggestions-private.js" defer></script>
+</head>
+<body data-root="" data-section="suggestions">
+  <a class="skip" href="#main-content">Skip to content</a>
+  <div class="site-shell">
+    <header data-workspace-header></header>
+    <main id="main-content" class="document-main idea-page">
+      <header class="page-head">
+        <p class="overline">Project workspace</p>
+        <h1>Suggestions</h1>
+        <p class="lede">Send Tim a design idea, a test to try, or a change to consider for the <a href="checklist.html">to-do list</a>.</p>
+      </header>
+            <noscript><p class="notice">Open the <a href="https://github.com/tklassy/ProjectRover/issues/new?title=Project%20Rover%20suggestion">GitHub submission form</a> to send a public suggestion.</p></noscript>
+      <div class="idea-layout">
+        <section class="section-card idea-compose" aria-labelledby="public-title">
+          <h2 id="public-title">Submit a suggestion</h2>
+          <form id="public-form">
+            <label for="public-topic">Topic</label>
+            <select id="public-topic"><option>General</option><option>Design</option><option>Build</option><option>Testing</option><option>Website</option></select>
+            <label for="public-text">Suggestion</label>
+            <textarea id="public-text" rows="5" maxlength="4000" required aria-describedby="public-hint" placeholder="What would you like to add, test, or change?"></textarea>
+            <p class="idea-meta" id="public-hint">Up to 4,000 characters. Suggestions submitted this way are public on GitHub.</p>
+            <button class="primary" type="submit">Prepare suggestion</button>
+          </form>
+          <div class="idea-handoff" id="public-handoff" hidden>
+            <p id="public-next" role="status"></p>
+            <a id="public-github" class="primary" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Continue to GitHub</a>
+            <details id="public-copy-help"><summary>Copy the issue body</summary><label for="public-body">Issue body to paste into GitHub</label><textarea id="public-body" rows="3" readonly></textarea><button id="public-copy" class="secondary" type="button">Copy issue body</button><p class="idea-message" id="public-copy-message" role="status"></p></details>
+          </div>
+        </section>
+        <aside class="idea-privacy" aria-labelledby="review-flow-title">
+          <h2 id="review-flow-title">From idea to review</h2>
+          <p>Prepare your idea here, then sign in to GitHub and choose <strong>Create</strong>. GitHub saves it with your account handle and submission time.</p>
+          <p>Tim reviews suggestions in the project queue. This page shows who submitted an idea and when. The Reviewed suggestions section holds the text he selects for the workspace.</p>
+          <a class="secondary" href="https://github.com/tklassy/ProjectRover/issues?q=is%3Aissue%20%22Project%20Rover%20suggestion%22%20in%3Atitle">Open GitHub review queue</a>
+        </aside>
+      </div>
+      <section class="section-card idea-published" aria-labelledby="incoming-title">
+        <h2 id="incoming-title">Incoming suggestions</h2>
+        <p>Load the submission log to see issue numbers, GitHub handles, and dates. Open an issue on GitHub to review its contents.</p>
+        <div class="idea-actions"><button id="public-load" type="button" class="secondary">Load submission log</button><button id="public-older" type="button" class="secondary" hidden>Load older issues</button></div>
+        <p id="public-log-status" class="idea-message" role="status" aria-live="polite"></p>
+        <div id="public-log"></div>
+      </section>
+      <section class="section-card idea-published" aria-labelledby="reviewed-title">
+        <h2 id="reviewed-title">Reviewed suggestions</h2>
+        <div id="public-reviewed"><p class="idea-meta">No reviewed suggestions have been published yet.</p></div>
+      </section>
+      <details class="section-card idea-sealed" id="idea-sealed">
+        <summary>Encrypted notes and owner inbox</summary>
+        <div class="idea-sealed-body">
+      <div class="idea-layout">
+        <section class="section-card idea-compose" aria-labelledby="compose-title">
+          <h2 id="compose-title">Send an encrypted note</h2>
+          <form id="idea-form">
+            <fieldset id="idea-fields" disabled>
+              <label for="idea-category">Topic</label>
+              <select id="idea-category" name="category"><option>General</option><option>Design</option><option>Build</option><option>Testing</option><option>Website</option></select>
+              <label for="idea-text">Suggestion</label>
+              <textarea id="idea-text" name="text" rows="6" required maxlength="1500" aria-describedby="idea-length" placeholder="What would you change or try?"></textarea>
+              <p class="idea-meta" id="idea-length">1,500 bytes available</p>
+              <div class="idea-actions"><button type="submit" class="primary" id="idea-prepare">Encrypt suggestion</button><button type="button" class="secondary" id="idea-clear">Clear draft</button></div>
+            </fieldset>
+          </form>
+          <p class="idea-message" id="idea-message" role="status" aria-live="polite"></p>
+          <div id="idea-handoff" hidden>
+            <p id="idea-confirm-help">Keep the encrypted issue body as supplied. Sign in to GitHub and choose <strong>Create</strong> to deliver it.</p>
+            <a id="idea-github" class="primary" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Confirm on GitHub</a>
+            <details id="idea-copy-help"><summary>Copy the encrypted issue body</summary>
+              <label for="idea-envelope">Encrypted message to paste into GitHub</label>
+              <textarea id="idea-envelope" rows="3" readonly spellcheck="false"></textarea>
+              <button id="idea-copy" type="button" class="secondary">Copy encrypted body</button>
+              <p id="idea-copy-status" class="idea-message" role="status"></p>
+            </details>
+          </div>
+        </section>
+        <aside class="idea-privacy" aria-labelledby="privacy-title">
+          <h2 id="privacy-title">What others can see</h2>
+          <p>Your browser encrypts the suggestion and its topic before opening GitHub. The public issue shows your GitHub username, its timestamp and an encrypted message. Reading the message requires Tim’s private key.</p>
+          <p>Keep the issue title generic. Text or comments you type directly into GitHub are public.</p>
+        </aside>
+      </div>
+      <details class="section-card idea-review" id="idea-review">
+        <summary>Owner inbox</summary>
+        <p>Choose the Project Rover private key file to read suggestions from any device. The key stays in this browser tab. Locking the inbox clears its decrypted entries from the page.</p>
+        <div class="idea-actions">
+          <button id="idea-unlock" class="primary" type="button" disabled>Choose owner key</button>
+          <button id="idea-refresh" class="secondary" type="button" hidden>Refresh inbox</button>
+          <button id="idea-lock" class="secondary" type="button" hidden>Lock inbox</button>
+          <input id="idea-key" type="file" accept="application/json,.json" hidden>
+        </div>
+        <p id="review-message" class="idea-message" role="status" aria-live="polite"></p>
+        <div id="idea-records"></div>
+        <button id="idea-more" class="secondary" type="button" hidden>Load older issues</button>
+      </details>
+        </div>
+      </details>
+    </main>
+    <footer data-workspace-footer></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b8c4a9">
+  <meta name="description" content="An illustrated design review of Project Rover, from the proposed six-wheel base to the first controlled bench trial.">
+  <title>Design review presentation | Project Rover</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="slides.css">
+  <script src="../workspace.js" defer></script>
+  <script src="slides.js" defer></script>
+</head>
+<body data-root="../" data-section="presentation">
+<a class="skip" href="#main-content">Skip to content</a>
+<div class="site-shell"><header data-workspace-header></header>
+<main id="main-content" class="document-main review-main">
+<div class="review-intro">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Workspace</a> <span aria-hidden="true">/</span> <span aria-current="page">Presentation</span></nav>
+<header class="page-head"><h1>Design review presentation</h1><p class="lede">Follow the proposed rover from its first workshop job to the one-wheel test that would justify building the chassis.</p>
+<div class="review-actions" hidden><button type="button" class="primary" id="start-presentation">Present slides</button><button type="button" class="secondary" id="print-slides">Print with notes</button></div>
+</header>
+<details class="review-outline"><summary>Slide index <span>18 slides</span></summary><ol><li><a href="#slide-1">Project Rover</a></li>
+<li><a href="#slide-2">A toolbox that can come to the workshop</a></li>
+<li><a href="#slide-3">What “bring me a Coke” would require</a></li>
+<li><a href="#slide-4">Who uses the rover</a></li>
+<li><a href="#slide-5">Four build phases and a later extension</a></li>
+<li><a href="#slide-6">Proposed control architecture</a></li>
+<li><a href="#slide-7">What the operator sees after a lost link</a></li>
+<li><a href="#slide-8">Design targets to test under load</a></li>
+<li><a href="#slide-9">Manual grasp before autonomous pickup</a></li>
+<li><a href="#slide-10">Full-concept budget</a></li>
+<li><a href="#slide-11">Risks that can stop the build</a></li>
+<li><a href="#slide-12">The backlog starts with one drive module</a></li>
+<li><a href="#slide-13">Why manual drive comes first</a></li>
+<li><a href="#slide-14">Ownership and review</a></li>
+<li><a href="#slide-15">What the planning work established</a></li>
+<li><a href="#slide-16">Five proposed build sprints</a></li>
+<li><a href="#slide-17">First proof of concept</a></li>
+<li><a href="#slide-18">Project Rover</a></li></ol></details>
+</div>
+<nav class="presenter-controls" aria-label="Presentation controls" hidden>
+<button type="button" id="previous-slide" aria-label="Previous slide" title="Previous slide (Left arrow)">← <span>Previous</span></button>
+<label for="slide-select">Slide <select id="slide-select"><option value="1">1. Project Rover</option>
+<option value="2">2. A toolbox that can come to the workshop</option>
+<option value="3">3. What “bring me a Coke” would require</option>
+<option value="4">4. Who uses the rover</option>
+<option value="5">5. Four build phases and a later extension</option>
+<option value="6">6. Proposed control architecture</option>
+<option value="7">7. What the operator sees after a lost link</option>
+<option value="8">8. Design targets to test under load</option>
+<option value="9">9. Manual grasp before autonomous pickup</option>
+<option value="10">10. Full-concept budget</option>
+<option value="11">11. Risks that can stop the build</option>
+<option value="12">12. The backlog starts with one drive module</option>
+<option value="13">13. Why manual drive comes first</option>
+<option value="14">14. Ownership and review</option>
+<option value="15">15. What the planning work established</option>
+<option value="16">16. Five proposed build sprints</option>
+<option value="17">17. First proof of concept</option>
+<option value="18">18. Project Rover</option></select></label>
+<button type="button" id="next-slide" aria-label="Next slide" title="Next slide (Right arrow)"><span>Next</span> →</button>
+<button id="end-presentation" type="button" title="Return to reading view (Escape)">Exit</button>
+</nav>
+<div class="review-deck"><article class="review-slide first-slide" id="slide-1" aria-labelledby="title-1">
+<div class="slide-kicker"><span>Design review</span><a class="slide-permalink" href="#slide-1" aria-label="Permanent link to slide 1">Slide 01 / 18</a></div>
+<h2 id="title-1" tabindex="-1">Project Rover</h2>
+<div class="slide-content"><div class="slide-cover"><div><p class="slide-tag">Tim</p><p class="slide-lead">Autonomous 6×6 utility rover</p><p>Personal senior robotics project</p></div><figure class="slide-figure"><a href="../assets/rover-concept.png" aria-label="View full-size figure: Proposed rover layout"><img src="../assets/rover-concept.png" width="1500" height="680" alt="Concept drawing of the six-wheel rover with a removable cargo tray and a reserved arm mount."></a><figcaption>Proposed rover layout</figcaption></figure></div></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>I am Tim. Project Rover is my personal robotics project. The drawing shows the proposed base, removable cargo tray and reserved arm mounting location. It is a planning illustration. The build and its capabilities still need physical validation.</p></details><div class="slide-source"><a href="../design/index.html">Engineering design</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-2" aria-labelledby="title-2">
+<div class="slide-kicker"><span>Use case</span><a class="slide-permalink" href="#slide-2" aria-label="Permanent link to slide 2">Slide 02 / 18</a></div>
+<h2 id="title-2" tabindex="-1">A toolbox that can come to the workshop</h2>
+<div class="slide-content"><p class="slide-tag">The household task</p><p class="slide-lead">A tool is in the garage. The person who needs it is working in another room.</p><div class="slide-grid "><section class="slide-card"><h3>First use</h3><p>Drive the loaded tray to the work area.</p></section>
+<section class="slide-card"><h3>Later use</h3><p>Send the rover to a named station, or ask it to retrieve a single item.</p></section></div><p class="slide-strip">A second use case sends the rover to a room to take an environmental reading.</p></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>A removable tool tray makes the first use case concrete. Start with the operator driving the platform, then add a named workshop station. Fetching an individual tool requires a separate arm and perception milestone. A garage check offers a second household use without a gripper.</p></details><div class="slide-source"><a href="../planning/synthetic-personas.html">Household use cases and personas</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-3" aria-labelledby="title-3">
+<div class="slide-kicker"><span>Use case</span><a class="slide-permalink" href="#slide-3" aria-label="Permanent link to slide 3">Slide 03 / 18</a></div>
+<h2 id="title-3" tabindex="-1">What “bring me a Coke” would require</h2>
+<div class="slide-content"><div class="slide-grid slide-sequence"><section class="slide-card"><h3>Receive and navigate</h3><p>Accept the request and navigate to a known kitchen station.</p></section>
+<section class="slide-card"><h3>Open and locate</h3><p>Align at the handle, open the door and identify the requested can.</p></section>
+<section class="slide-card"><h3>Grasp and verify</h3><p>Grip the can, confirm possession and verify the door closes.</p></section>
+<section class="slide-card"><h3>Deliver and report</h3><p>Carry the secured can back and report the outcome.</p></section></div><p class="slide-strip">Long-term demonstration. The first autonomous grasp uses a known object at a marked pickup station.</p></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>The refrigerator example combines navigation, appliance interaction, object perception, grip verification and a return trip. Each step has its own failure condition. Start the autonomous arm milestone with a known can at a marked pickup station first. A mini fridge precedes a full-size appliance.</p></details><div class="slide-source"><a href="../design/manipulation-and-tasks.html">Arm and household tasks</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-4" aria-labelledby="title-4">
+<div class="slide-kicker"><span>Project planning</span><a class="slide-permalink" href="#slide-4" aria-label="Permanent link to slide 4">Slide 04 / 18</a></div>
+<h2 id="title-4" tabindex="-1">Who uses the rover</h2>
+<div class="slide-content"><div class="slide-grid "><section class="slide-card"><h3>Alex · workshop operator</h3><p>Needs the cargo tray to stay secure and the rover to stop predictably.</p></section>
+<section class="slide-card"><h3>Priya · household requester</h3><p>Needs readings that identify the room and time of measurement.</p></section>
+<section class="slide-card"><h3>Sam · builder and maintainer</h3><p>Needs the last command, fault and measured response to diagnose a failed run.</p></section>
+<section class="slide-card"><h3>Morgan · Home Assistant user</h3><p>Needs a clear completed or blocked outcome for each requested job.</p></section></div><p class="slide-strip">These four synthetic personas are hypotheses for future interviews and trials.</p></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>The planning pages use synthetic personas to test assumptions about people and jobs. These examples are provisional and can be revised with observations of real tasks. The builder also operates and maintains the early prototype.</p></details><div class="slide-source"><a href="../planning/synthetic-personas.html">Synthetic personas</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-5" aria-labelledby="title-5">
+<div class="slide-kicker"><span>Build strategy</span><a class="slide-permalink" href="#slide-5" aria-label="Permanent link to slide 5">Slide 05 / 18</a></div>
+<h2 id="title-5" tabindex="-1">Four build phases and a later extension</h2>
+<div class="slide-content"><div class="slide-table" role="region" aria-label="Four build phases and a later extension" tabindex="0"><table><caption class="visually-clipped">Four build phases and a later extension</caption><thead><tr><th scope="col">Stage</th><th scope="col">Capability to demonstrate</th></tr></thead><tbody><tr><th scope="row">1  Manual mobility</th><td>Drive, turn and stop a loaded six-wheel base.</td></tr>
+<tr><th scope="row">2  Autonomous navigation</th><td>Reach a named waypoint and handle a blocked route.</td></tr>
+<tr><th scope="row">3  Manual arm</th><td>Pick up an object and place it in the cargo tray.</td></tr>
+<tr><th scope="row">4  Autonomous manipulation</th><td>Detect, grasp and verify a known object at a marked station.</td></tr>
+<tr><th scope="row">5  Household extension</th><td>Request a task from Home Assistant and report its result.</td></tr></tbody></table></div><p class="slide-strip">Dock positioning and verified charging have separate acceptance checks.</p></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>The manual base is the first useful release. Phase 2 adds navigation only after the rolling platform works. Dock positioning and charging each need their own evidence. Manual grip and stability come before autonomous pickup. Household automation combines functions proven earlier.</p></details><div class="slide-source"><a href="../design/index.html#milestones">Design milestones</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-6" aria-labelledby="title-6">
+<div class="slide-kicker"><span>Control system</span><a class="slide-permalink" href="#slide-6" aria-label="Permanent link to slide 6">Slide 06 / 18</a></div>
+<h2 id="title-6" tabindex="-1">Proposed control architecture</h2>
+<div class="slide-content"><figure class="slide-figure"><a href="../assets/control-architecture.png" aria-label="View full-size figure: Raspberry Pi, ESP32 and the independent stop"><img src="../assets/control-architecture.png" width="1500" height="650" alt="Control diagram showing high-level Raspberry Pi functions, ESP32 local drive control, sensor feedback and an independent stop." loading="lazy"></a><figcaption>Raspberry Pi, ESP32 and the independent stop</figcaption></figure></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>The proposed Pi runs ROS 2, mapping, perception and task planning. The ESP32 handles timing-sensitive motor control and detects stale commands. The independent stop must remain effective even if high-level software or communications fail. Controller models and the interface are candidates.</p></details><div class="slide-source"><a href="../design/navigation-and-sensing.html#controllers">Controller responsibilities</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-7" aria-labelledby="title-7">
+<div class="slide-kicker"><span>Operator interface</span><a class="slide-permalink" href="#slide-7" aria-label="Permanent link to slide 7">Slide 07 / 18</a></div>
+<h2 id="title-7" tabindex="-1">What the operator sees after a lost link</h2>
+<div class="slide-content"><div class="slide-evidence"><div><p class="slide-tag">SIMULATED FAULT</p><p class="slide-lead">The last request was forward. The controller now reports stopped.</p><p>Separate command, output and fault fields explain why the rover is stationary.</p></div><figure class="slide-figure"><a href="../assets/operator-console.png" aria-label="View full-size figure: Interface sketch · manual drive console"><img src="../assets/operator-console.png" width="1520" height="1040" alt="Manual console wireframe. The last request was forward, the watchdog reports a stale command and drive output is stopped." loading="lazy"></a><figcaption>Interface sketch · manual drive console</figcaption></figure></div></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>This operator interface is a design wireframe. The operator last requested forward motion. The command became stale, the watchdog expired and the local controller inhibited drive output. The display separates the last requested action from the motion the controller actually applied.</p></details><div class="slide-source"><a href="../design/navigation-and-sensing.html#controllers">Control architecture</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-8" aria-labelledby="title-8">
+<div class="slide-kicker"><span>Engineering targets</span><a class="slide-permalink" href="#slide-8" aria-label="Permanent link to slide 8">Slide 08 / 18</a></div>
+<h2 id="title-8" tabindex="-1">Design targets to test under load</h2>
+<div class="slide-content"><div class="slide-table" role="region" aria-label="Design targets to test under load" tabindex="0"><table><caption class="visually-clipped">Design targets to test under load</caption><thead><tr><th scope="col">Target</th><th scope="col">Preliminary value</th><th scope="col">What a test record must capture</th></tr></thead><tbody><tr><th scope="row">Curb traversal</th><td>5–6 in ledge</td><td>Obstacle profile, load, approach, slip and tilt.</td></tr>
+<tr><th scope="row">Chassis payload</th><td>10–20 lb cargo</td><td>Loaded mass, terrain, control and stability.</td></tr>
+<tr><th scope="row">Arm payload</th><td>2–5 lb at useful reach</td><td>Object mass, reach, pose, grip and chassis movement.</td></tr></tbody></table></div><p class="slide-strip">The normal cargo load, operating limits and repeatability thresholds remain open.</p></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>These are preliminary engineering targets. Record normal cargo and actual surface for a curb trial, and record reach and pose with every arm payload trial. A payload figure without its geometry cannot establish working capacity. Neither target has been demonstrated.</p></details><div class="slide-source"><a href="../design/verification.html">Design verification</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-9" aria-labelledby="title-9">
+<div class="slide-kicker"><span>Manipulation</span><a class="slide-permalink" href="#slide-9" aria-label="Permanent link to slide 9">Slide 09 / 18</a></div>
+<h2 id="title-9" tabindex="-1">Manual grasp before autonomous pickup</h2>
+<div class="slide-content"><figure class="slide-figure"><a href="../assets/arm-concept.png" aria-label="View full-size figure: Arm and gripper concept"><img src="../assets/arm-concept.png" width="1500" height="480" alt="Concept drawing of the articulated rover arm, gripper and proposed working reach." loading="lazy"></a><figcaption>Arm and gripper concept</figcaption></figure><p class="slide-strip">Phase 3 verifies manual pickup and tray placement. Phase 4 adds perception and grasp verification.</p></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>The initial arm test pairs a known object with a measured reach. A later autonomous trial repeats the pickup at a marked station and detects a missed grasp. Only expand to drawers and refrigerator handles after measuring reach, resistance and the stability of the loaded base.</p></details><div class="slide-source"><a href="../design/manipulation-and-tasks.html#arm">Arm design</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-10" aria-labelledby="title-10">
+<div class="slide-kicker"><span>Cost planning</span><a class="slide-permalink" href="#slide-10" aria-label="Permanent link to slide 10">Slide 10 / 18</a></div>
+<h2 id="title-10" tabindex="-1">Full-concept budget</h2>
+<div class="slide-content"><div class="slide-evidence cost-slide"><div><p class="slide-lead">$1,200–$2,230</p><p>Historical estimate for the full concept across 14 line items.</p></div><figure class="slide-figure"><a href="../assets/budget-ranges.png" aria-label="View full-size figure: Historical cost ranges by subsystem, in US dollars"><img src="../assets/budget-ranges.png" width="1500" height="630" alt="Estimated costs grouped by subsystem. The rolling platform ranges from $465 to $770 and the full concept totals $1,200 to $2,230. See the linked ledger for all 14 items." loading="lazy"></a><figcaption>Historical cost ranges by subsystem, in US dollars</figcaption></figure></div><p class="slide-strip">Before purchasing, price one representative wheel, motor, driver and bench setup.</p></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>The 14 historical line items total $1,200 to $2,230. The range assumes access to Ryobi batteries and a 3D printer. It estimates the full concept. Supplier quotes, actual spending and a Phase 1 budget require separate records. Reprice the bench parts before ordering the six-wheel set.</p></details><div class="slide-source"><a href="../design/cost-and-procurement.html#ledger">Historical cost ledger</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-11" aria-labelledby="title-11">
+<div class="slide-kicker"><span>Risk assessment</span><a class="slide-permalink" href="#slide-11" aria-label="Permanent link to slide 11">Slide 11 / 18</a></div>
+<h2 id="title-11" tabindex="-1">Risks that can stop the build</h2>
+<div class="slide-content"><div class="slide-evidence"><div><p class="slide-tag">R01 · CURB TRAVERSAL</p><p class="slide-lead">A loaded rover can slip or tip as it meets a ledge.</p><p>Increase height in supervised trials. Log the load, approach angle and observed tilt for each run.</p></div><figure class="slide-figure"><a href="assets/risk.png" aria-label="View full-size figure: Planning excerpt · risk register"><img src="assets/risk.png" width="1386" height="627" alt="Risk register excerpt. R01 identifies a slip or tip during loaded curb traversal. The linked register includes the full entries and mitigations." loading="lazy"></a><figcaption>Planning excerpt · risk register</figcaption></figure></div></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>The risk register is a planning assessment. Review observed current, traction, stability and controller behavior after each test. A physically seated dock proves positioning only. Charge status needs separate evidence with an appropriate charger and the pack protections intact.</p></details><div class="slide-source"><a href="../planning/risk-register.html#r01">Risk register · R01</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-12" aria-labelledby="title-12">
+<div class="slide-kicker"><span>Product backlog</span><a class="slide-permalink" href="#slide-12" aria-label="Permanent link to slide 12">Slide 12 / 18</a></div>
+<h2 id="title-12" tabindex="-1">The backlog starts with one drive module</h2>
+<div class="slide-content"><div class="slide-evidence"><div><p class="slide-tag">FIRST SLICE</p><p class="slide-lead">One representative wheel and motor can expose fit, feedback or power problems early.</p><p>B01 records the load and envelope. B02 captures a one-wheel trace. B03 checks the stop on command loss.</p></div><figure class="slide-figure"><a href="assets/backlog.png" aria-label="View full-size figure: Planning excerpt · product backlog"><img src="assets/backlog.png" width="1386" height="627" alt="Backlog excerpt with B01 for the loaded envelope, B02 for a single-wheel trace and B03 for loss of command." loading="lazy"></a><figcaption>Planning excerpt · product backlog</figcaption></figure></div></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>The backlog connects a feature to a testable outcome. For the representative drive module, log the configuration, command, encoder output and any fault. Use the results to update assumptions before committing to the full chassis.</p></details><div class="slide-source"><a href="../planning/product-backlog.html#b01">Product backlog · B01–B03</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-13" aria-labelledby="title-13">
+<div class="slide-kicker"><span>Prioritization</span><a class="slide-permalink" href="#slide-13" aria-label="Permanent link to slide 13">Slide 13 / 18</a></div>
+<h2 id="title-13" tabindex="-1">Why manual drive comes first</h2>
+<div class="slide-content"><div class="slide-table" role="region" aria-label="Why manual drive comes first" tabindex="0"><table><caption class="visually-clipped">Why manual drive comes first</caption><thead><tr><th scope="col">Candidate feature</th><th scope="col">RICE score</th></tr></thead><tbody><tr><th scope="row">Manual drive and controlled stop</th><td>14.40</td></tr>
+<tr><th scope="row">Fault and event log</th><td>10.67</td></tr>
+<tr><th scope="row">Removable cargo tray</th><td>8.00</td></tr></tbody></table></div><p class="slide-strip">Forecast across 12 hypothetical use sessions. A physical test still has to establish whether each feature works.</p></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>RICE ranks exploratory planning options by estimated reach, impact and confidence divided by effort. The RICE analysis models twelve hypothetical mixed-use sessions. These figures are forecasts. The release also requires successful fault-stop behavior regardless of its numerical rank.</p></details><div class="slide-source"><a href="../planning/rice-prioritization.html">RICE inputs and rankings</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-14" aria-labelledby="title-14">
+<div class="slide-kicker"><span>Project ownership</span><a class="slide-permalink" href="#slide-14" aria-label="Permanent link to slide 14">Slide 14 / 18</a></div>
+<h2 id="title-14" tabindex="-1">Ownership and review</h2>
+<div class="slide-content"><div class="slide-evidence"><div><p class="slide-tag">PROJECT OWNER</p><p class="slide-lead">Tim</p><p>The RACI matrix gives Tim responsibility and accountability across eight planned epics.</p></div><figure class="slide-figure"><a href="assets/raci.png" aria-label="View full-size figure: Planning excerpt · RACI matrix"><img src="assets/raci.png" width="1386" height="618" alt="RACI matrix excerpt assigning Tim responsibility and accountability for the planned epics." loading="lazy"></a><figcaption>Planning excerpt · RACI matrix</figcaption></figure></div></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>This is Tim’s personal project. Tim is responsible and accountable for engineering decisions, backlog priorities and test records. Possible consultations do not imply participation or signoff by anyone else. Update assignments only when someone actually agrees to a review.</p></details><div class="slide-source"><a href="../planning/raci-matrix.html">RACI matrix</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-15" aria-labelledby="title-15">
+<div class="slide-kicker"><span>Verification</span><a class="slide-permalink" href="#slide-15" aria-label="Permanent link to slide 15">Slide 15 / 18</a></div>
+<h2 id="title-15" tabindex="-1">What the planning work established</h2>
+<div class="slide-content"><div class="slide-evidence"><div><p class="slide-tag">13 REQUIREMENTS</p><p class="slide-lead">The rolling-platform table gives each capability a test ID and a way to check it.</p><p>M-01 and S-01 connect manual driving to fault handling in the first control trial.</p></div><figure class="slide-figure"><a href="assets/verification.png" aria-label="View full-size figure: Planning excerpt · requirements and verification"><img src="assets/verification.png" width="1428" height="738" alt="Requirements excerpt with test IDs and acceptance checks for the rolling platform, including M-01 manual drive and S-01 fault handling." loading="lazy"></a><figcaption>Planning excerpt · requirements and verification</figcaption></figure></div></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>The engineering design consolidates both earlier Rover documents. The planning pages adapt the COMP 490 deliverables for a solo project. IDs tie related design and test artifacts together. Hardware, navigation, charging and manipulation tests still need evidence.</p></details><div class="slide-source"><a href="../planning/requirements-verification.html#m-01">Requirements and verification</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-16" aria-labelledby="title-16">
+<div class="slide-kicker"><span>Sprint planning</span><a class="slide-permalink" href="#slide-16" aria-label="Permanent link to slide 16">Slide 16 / 18</a></div>
+<h2 id="title-16" tabindex="-1">Five proposed build sprints</h2>
+<div class="slide-content"><div class="slide-grid "><section class="slide-card"><h3>1–2 · Define the base</h3><p>Measure the tray load and clearances, then select one drive module to test.</p></section>
+<section class="slide-card"><h3>3 · Define controls</h3><p>Set the command timeout, fault message and deliberate restart behavior.</p></section>
+<section class="slide-card"><h3>4 · Test one wheel</h3><p>Run forward, reverse and link-loss trials. Record encoder and power traces.</p></section>
+<section class="slide-card"><h3>5 · Integrate the base</h3><p>If bench tests pass, progress to one side, six wheels, a loaded tray and staged obstacles.</p></section></div><p class="slide-strip">Each sprint is proposed for two weeks. The clock starts when build planning begins.</p></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>These are five proposed two-week work periods. None has started. Sprint 1 defines the intended tray trip, loaded envelope and obstacle. Sprint 2 compares drive components, checks inventory and specifies a representative bench module. Sprint 3 defines command freshness, fault feedback and deliberate restart between the Raspberry Pi and ESP32. Sprint 4 tests the restrained wheel against normal and lost-command cases. Start integration in sprint 5 only if the bench evidence supports it. Set dates once Tim begins build planning and adjust around results and component availability.</p></details><div class="slide-source"><a href="../planning/proposed-sprints.html">Proposed sprint plans</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-17" aria-labelledby="title-17">
+<div class="slide-kicker"><span>First milestone</span><a class="slide-permalink" href="#slide-17" aria-label="Permanent link to slide 17">Slide 17 / 18</a></div>
+<h2 id="title-17" tabindex="-1">First proof of concept</h2>
+<div class="slide-content"><p class="slide-tag">Bench test</p><p class="slide-lead">Can one wheel respond to a manual command and stop when that command expires?</p><p>Record the encoder response, current, temperature and stop behavior with the configuration used for the trial.</p><p class="slide-strip">Next milestone · Integrate the tested drive and stop behavior into the six-wheel rolling base.</p></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>Prepare a one-module bench trial. Confirm the exact candidate motor and available power components with their documentation. Exercise the module and local stop under controlled conditions. Revise the Phase 1 bill of materials using the results.</p></details><div class="slide-source"><a href="../checklist.html">Build to-do list</a></div></div>
+</article>
+
+<article class="review-slide" id="slide-18" aria-labelledby="title-18">
+<div class="slide-kicker"><span>Discussion</span><a class="slide-permalink" href="#slide-18" aria-label="Permanent link to slide 18">Slide 18 / 18</a></div>
+<h2 id="title-18" tabindex="-1">Project Rover</h2>
+<div class="slide-content"><p class="slide-lead">The first demonstration is a rover that a person can drive, stop and trust with a small load.</p><p>Autonomous delivery and household manipulation build on that result.</p><p class="closing-question">Questions?</p></div>
+<div class="slide-foot"><details class="speaker-notes"><summary>Speaker notes</summary><p>Close by returning to the motivating use case. The first decision is whether one representative drive module is ready to become part of a rolling chassis. Later navigation and household tasks depend on that evidence. Invite questions about priorities, tests and open design decisions.</p></details><div class="slide-source"><a href="../suggestions.html">Submit a suggestion</a></div></div>
+</article></div>
+</main><footer data-workspace-footer></footer></div>
+</body></html>

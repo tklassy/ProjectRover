@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#b8c4a9"><meta name="description" content="Search Project Rover’s engineering handbook, plans, requirements, to-do items and design presentation.">
+<title>Search the workspace | Project Rover</title>
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="search.css">
+<script src="workspace.js" defer></script><script src="data/search-index.js" defer></script><script src="search.js" defer></script>
+</head>
+<body data-root="" data-section="search"><a class="skip" href="#main-content">Skip to content</a>
+<div class="site-shell"><header data-workspace-header></header>
+<main id="main-content" class="document-main">
+<header class="page-head"><h1>Search the workspace</h1><p class="lede">Find a design decision, planning record, requirement, build item or presentation slide.</p></header>
+<section class="section-card"><form id="workspace-search" role="search">
+<label for="search-query">Search words or ID</label><div class="search-controls">
+<input class="search-input" type="search" id="search-query" name="q" placeholder="e.g. D-01, curb, budget, RACI" autocomplete="off">
+<select name="area" id="search-area" aria-label="Search area"><option value="">All areas</option><option>Design</option><option>Planning</option><option>Presentation</option><option>To-do</option><option>Workspace</option></select>
+<button class="primary" type="submit">Search</button></div></form>
+<div id="search-start"><p>Browse the <a href="documents.html">page directory</a> or try a search.</p><div class="search-examples"><a href="?q=D-01">Dock requirement D-01</a><a href="?q=proposed+sprints">Proposed sprints</a><a href="?q=RACI">RACI matrix</a><a href="?q=B01">Build item B01</a></div></div>
+<noscript><p>Search uses JavaScript on your device. Browse the <a href="documents.html">page directory</a> to open a page directly.</p></noscript>
+<p id="search-status" role="status" aria-live="polite"></p><ol id="search-results" aria-label="Search results"></ol><button id="search-more" class="secondary" type="button" hidden>Show more results</button>
+</section></main><footer data-workspace-footer></footer></div></body></html>

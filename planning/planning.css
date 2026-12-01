@@ -1,0 +1,33 @@
+.plan-main{padding:clamp(.75rem,3.5vw,2.4rem);min-width:0}
+.plan-main .breadcrumb{font-size:.87rem;line-height:1.6;margin-bottom:.8rem;color:var(--muted)}
+.plan-main .page-head{padding:clamp(.9rem,2.2vw,1.5rem) 0 .8rem}
+.plan-main .page-head h1{max-width:24ch;font-size:clamp(2.2rem,4.2vw,3.55rem)}
+.plan-main .page-head .lede{margin-top:.65rem;max-width:70ch;font-size:1.08rem}
+.plan-main .plan-section h2,.plan-main .plan-cards-section h2{margin-bottom:.8rem}
+.plan-main .plan-section>p{max-width:82ch;margin:.65rem 0}
+.plan-main .plan-card{border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}
+.plan-main .plan-cards-section:nth-of-type(5n + 1) .plan-card{background:#eef2e7}
+.plan-main .plan-cards-section:nth-of-type(5n + 2) .plan-card{background:#edf2f7}
+.plan-main .plan-cards-section:nth-of-type(5n + 3) .plan-card{background:#f7efdf}
+.plan-main .plan-cards-section:nth-of-type(5n + 4) .plan-card{background:#f5eae3}
+.plan-main .plan-cards-section:nth-of-type(5n + 5) .plan-card{background:#eeefeb}
+.plan-main .plan-card:hover{border-color:#81947b;box-shadow:0 3px 11px #263d2a0e}
+.plan-main .plan-index-nav,.plan-main .plan-jump{padding:.65rem .9rem;border:1px solid var(--line);border-radius:12px;background:var(--cream)}
+.plan-main .plan-table{border:1px solid var(--line);background:var(--white)}
+.plan-main .plan-table thead{background:var(--mint)}.plan-main .plan-table tbody tr+tr{border-top:1px solid var(--line)}
+.plan-main .plan-table tbody tr:nth-child(even){background:#f6f6ee}
+.plan-main .plan-figure img{border:1px solid var(--line);border-radius:12px;background:white}
+.plan-main .plan-figure figcaption{font-size:.9rem;color:var(--muted)}
+.plan-main .plan-cards-section,.plan-main .plan-section{margin-block:2.3rem}
+.plan-main .plan-link-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.9rem}
+.plan-main .plan-card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:.45rem;padding:1rem 1.15rem;height:auto;text-decoration:none}
+.plan-main .plan-card strong{font-size:1.06rem}.plan-main .plan-card span{font-size:.92rem;line-height:1.5;font-weight:400}
+.plan-main .plan-table{overflow-x:auto;margin:.75rem 0 1.2rem;max-width:100%;border-radius:.65rem}
+.plan-main .plan-table table{width:100%;min-width:35rem;border-collapse:collapse;text-align:left}
+.plan-main .plan-table th,.plan-main .plan-table td{vertical-align:top;padding:.65rem .8rem;line-height:1.5}
+.plan-main .plan-table tbody th{font-weight:600}.plan-main .plan-table a{text-underline-offset:.16em}
+.plan-main .plan-index-nav,.plan-main .plan-jump{display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:center;line-height:1.85}
+.plan-main .plan-figure{margin:1.3rem 0;max-width:57rem}.plan-main .plan-figure img{display:block;width:100%;height:auto;object-fit:contain}.plan-main .plan-figure figcaption{margin-top:.55rem}
+.plan-main .plan-return{border-top:1px solid #cbd5cb;padding-block:1.15rem;margin-top:2.5rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.plan-main .plan-section{scroll-margin-top:1.5rem}.plan-main tr:target{outline:2px solid #507564;outline-offset:-2px;background:#eef3df}
+@media(max-width:600px){.plan-main .plan-table table{min-width:31rem}.plan-main .plan-table th,.plan-main .plan-table td{font-size:.9rem;padding:.6rem}.plan-main .plan-cards-section,.plan-main .plan-section{margin-block:1.7rem}.plan-main .plan-index-nav{display:grid;gap:.1rem}}

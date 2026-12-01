@@ -1,22 +1,26 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#b8c4a9"><meta name="description" content="Rover’s versioned 14-story checklist, with phase and status filters, editable evidence and export.">
-<title>Checklist | Project Rover</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Serif:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link href="styles.css" rel="stylesheet"><script src="data/checklist.js" defer></script>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#b8c4a9">
+<meta name="description" content="Dated engineering to-do list with saved status, test evidence, filtering and checklist export.">
+<title>To-do | Project Rover</title>
+<link rel="stylesheet" href="styles.css">
+<script src="workspace.js" defer></script>
+<script src="data/checklist.js" defer></script>
 <script src="site.js" defer></script>
 </head>
-<body><a class="skip" href="#main-content">Skip to content</a>
-<div class="site-shell"><header class="masthead">
-<a href="index.html" class="brand"><span class="rover-symbol" aria-hidden="true"><svg viewBox="0 0 46 30" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 16 6-7h17l5 5h9v6h-3M6 20H3v-4m14 4h3m8 0h3M19 9V5h5"/><circle cx="11" cy="20" r="4"/><circle cx="24" cy="20" r="4"/><circle cx="35" cy="20" r="4"/></svg></span>Project Rover</a>
-<span class="owner">Timothy Klascius</span></header>
-<nav class="site-nav" aria-label="Project navigation"><a href="index.html">Overview</a><a href="design.html">Design</a><a href="roadmap.html">Roadmap</a><a href="checklist.html" aria-current="page">Checklist</a><a href="changelog.html">Changelog</a><a href="documents.html">Documents</a></nav>
-<main id="main-content"><header class="page-intro"><div class="title-line"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7l2 2 4-5m3 3h7M4 16l2 2 4-5m3 3h7"/></svg><h1>Build checklist</h1></div><p>Track the 14 stories from the planning workbook. Open a story to see its acceptance evidence or save a dated result.</p></header>
-<section class="panel tracker-panel" aria-label="Filter and edit build stories"><div class="tracker-bar"><label for="phase-filter">Phase <select id="phase-filter"><option value="all">All phases</option><option value="1">01 · Mobility</option><option value="2">02 · Navigation</option><option value="3">03 · Manual arm</option><option value="4">04 · Manipulation</option><option value="5">05 · Automation</option></select></label><label for="status-filter">Status <select id="status-filter"><option value="all">All statuses</option><option>Ready to plan</option><option>Proposed</option><option>In progress</option><option>Verified</option></select></label><button id="export" class="light-btn" type="button">Export checklist ↓</button></div>
+<body data-root="" data-section="checklist">
+<a class="skip" href="#main-content">Skip to content</a>
+<div class="site-shell"><header data-workspace-header></header>
+<main id="main-content">
+<header class="page-intro"><div class="title-line"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7l2 2 4-5m3 3h7M4 16l2 2 4-5m3 3h7"/></svg><h1>To-do list</h1></div><p>Build work is grouped by the date it was added. The November 30 baseline contains 14 proposed stories. Open an item to read its acceptance criteria, update its status or record evidence.</p></header>
+<details class="add-task"><summary>Add a to-do</summary><form id="new-task" class="edit"><label>Task name<input name="title" required maxlength="100" autocomplete="off"></label><label>Added on<input name="addedOn" type="date" required></label><label>What would count as done?<textarea rows="2" name="acceptance" required maxlength="1200"></textarea></label><label>Phase<select name="phase" required><option value="1">1 · Manual mobility</option><option value="2">2 · Navigation</option><option value="3">3 · Manual arm</option><option value="4">4 · Autonomous manipulation</option><option value="5">5 · Household automation</option></select></label><button class="primary" type="submit">Add in this browser</button></form></details><section class="panel tracker-panel" aria-label="Filter and edit build stories"><div class="tracker-bar"><label for="phase-filter">Phase <select id="phase-filter"><option value="all">All phases</option><option value="1">01 · Mobility</option><option value="2">02 · Navigation</option><option value="3">03 · Manual arm</option><option value="4">04 · Manipulation</option><option value="5">05 · Automation</option></select></label><label for="status-filter">Status <select id="status-filter"><option value="all">All statuses</option><option>Ready to plan</option><option>Proposed</option><option>In progress</option><option>Verified</option></select></label><button id="export" class="light-btn" type="button">Export checklist ↓</button></div>
   <div class="tracker-meta"><span id="count" aria-live="polite"></span><span id="storage-note" aria-live="polite"></span></div>
-  <div id="stories" class="stories"></div><noscript>Enable JavaScript to edit the checklist, or use the Product Backlog tab in the <a href="https://docs.google.com/document/d/1w5qbRtNtqgSAwaVuguq1frRnerHZ8nuziFviboPpr9M/edit">planning workbook</a>.</noscript></section>
-<aside class="tip"><h2>Saving updates</h2><p>Changes stay in this browser until you export the checklist and commit the reviewed file as <code>data/checklist.js</code>. A verified story needs a date and a reference to the test evidence.</p></aside></main>
-<footer><div><strong>Project Rover</strong><span>Personal senior robotics project</span></div><div><a href="index.html#development-notice">AI development notice</a><a href="https://github.com/tklassy/ProjectRover">GitHub repository <span aria-hidden="true">↗</span></a></div></footer>
-</div></body></html>
+  <div id="stories" class="stories"></div><noscript>Read the 14 initial stories in the <a href="planning/product-backlog.html">product backlog</a>. Enable JavaScript to filter and edit the to-do list.</noscript></section>
+<aside class="tip"><h2>Saving updates</h2><p>A saved task or status change stays in this browser. To share it across devices, export the list and commit the reviewed <code>data/checklist.js</code> to the project repository. Mark an item verified only after recording a date and evidence.</p><div class="inline-links"><a href="planning/product-backlog.html">Product backlog</a><a href="planning/proposed-sprints.html">Proposed sprints</a><a href="suggestions.html">Capture an idea</a></div></aside>
+</main>
+<footer data-workspace-footer></footer></div>
+</body></html>
+

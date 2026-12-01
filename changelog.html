@@ -1,24 +1,26 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#b8c4a9"><meta name="description" content="Changes to the personal Project Rover engineering and development record.">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#b8c4a9">
+<meta name="description" content="Dated changes to the Project Rover workspace and engineering baseline.">
 <title>Changelog | Project Rover</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Serif:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link href="styles.css" rel="stylesheet"></head>
-<body><a class="skip" href="#main-content">Skip to content</a>
-<div class="site-shell"><header class="masthead">
-<a href="index.html" class="brand"><span class="rover-symbol" aria-hidden="true"><svg viewBox="0 0 46 30" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 16 6-7h17l5 5h9v6h-3M6 20H3v-4m14 4h3m8 0h3M19 9V5h5"/><circle cx="11" cy="20" r="4"/><circle cx="24" cy="20" r="4"/><circle cx="35" cy="20" r="4"/></svg></span>Project Rover</a>
-<span class="owner">Timothy Klascius</span></header>
-<nav class="site-nav" aria-label="Project navigation"><a href="index.html">Overview</a><a href="design.html">Design</a><a href="roadmap.html">Roadmap</a><a href="checklist.html">Checklist</a><a href="changelog.html" aria-current="page">Changelog</a><a href="documents.html">Documents</a></nav>
-<main id="main-content"><header class="page-intro"><div class="title-line"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 2-6M3 5v5h5m4-4v6l4 2"/></svg><h1>Changelog</h1></div><p>A dated record of changes to the Rover design, supporting documents and project website.</p></header>
-<div class="history"><article class="change"><div class="date"><time datetime="2026-11-30">November 30, 2026</time></div><div><h2>Project pages and planning update</h2><ul>
-<li>Split the site into dedicated overview, design, roadmap, checklist, changelog and document pages. The renewed layout follows the other course project sites.</li>
-<li>Added the AI development notice and the purpose of this personal robotics project.</li>
-<li>Replaced the workbook’s retrospective tabs with proposed sprints and future evidence. Hardware work has yet to begin.</li>
-<li>Designated the merged Google Doc as the current engineering design and kept the downloadable editions together on the Documents page.</li>
-<li>Restored four drawings from the earlier design to the canonical document and the website gallery. They show chassis layout, power distribution, docking and task execution.</li>
-</ul><div class="inline-links"><a href="documents.html">Project documents</a><a href="roadmap.html">Development roadmap</a></div></div></article>
-<article class="change"><div class="date"><time datetime="2026-11-30">November 30, 2026</time></div><div><h2>Initial design baseline</h2><p>Merged the two engineering sources, reconciled the 14 historical cost lines, adapted the COMP 490 exercises for Rover and documented 13 acceptance requirements. Added the first design review and 14-story build checklist.</p><p>Physical build and hardware tests were pending at this baseline.</p></div></article></div></main>
-<footer><div><strong>Project Rover</strong><span>Personal senior robotics project</span></div><div><a href="index.html#development-notice">AI development notice</a><a href="https://github.com/tklassy/ProjectRover">GitHub repository <span aria-hidden="true">↗</span></a></div></footer>
-</div></body></html>
+<link rel="stylesheet" href="styles.css">
+<script src="workspace.js" defer></script>
+
+</head>
+<body data-root="" data-section="changelog">
+<a class="skip" href="#main-content">Skip to content</a>
+<div class="site-shell"><header data-workspace-header></header>
+<main id="main-content">
+<header class="page-head"><p class="overline">Project record</p><h1>Changelog</h1><p class="lede">Dated changes to the website, engineering design and project plan. Build results enter this record when there is test evidence.</p></header>
+<section class="day-log" id="changes-2026-11-30"><h2><time datetime="2026-11-30">November 30, 2026</time></h2>
+<article class="release-note"><h3>Project purpose and AI development notice</h3><p>Added Tim’s estimate of AI assistance for the website’s code to every page. The notice explains how Tim uses AI while learning robotics and how he will verify results with measurements and bench tests.</p><a href="index.html#development-notice">Read the development notice</a></article>
+<article class="release-note"><h3>Website becomes the project workspace</h3><ul><li>Moved the complete engineering design, planning records and 18-slide design review into linked webpages. The website is now the working source for each.</li><li>Added a searchable page directory and connected design decisions, risk records, verification and proposed sprints.</li><li>Organized the build to-do list by date and added a form for new tasks with acceptance criteria. Existing build-story IDs and browser drafts carry forward.</li><li>Added a suggestions page for ideas to review before they enter the build plan.</li></ul><div class="inline-links"><a href="design/index.html">Design handbook</a><a href="planning/index.html">Planning records</a><a href="presentation/index.html">Design review</a></div></article>
+<article class="release-note"><h3>Project pages and planning revision</h3><ul><li>Introduced a multipage layout with the course sites’ rounded pastel styling, development notice and learning objective.</li><li>Replaced prospective retrospective entries with a proposed sprint plan. Updated the review presentation accordingly.</li><li>Restored the top-down chassis, power distribution, dock interface and task-engine drawings, with their design assumptions.</li></ul><div class="inline-links"><a href="design.html">Figure gallery</a><a href="planning/proposed-sprints.html">Proposed sprints</a></div></article>
+<article class="release-note"><h3>Initial engineering baseline</h3><p>Merged the two source designs, reconciled 14 historical cost lines, documented 13 acceptance requirements and prepared the initial backlog of 14 build stories. Hardware fabrication and testing were pending.</p><div class="inline-links"><a href="design/cost-and-procurement.html">Component budget</a><a href="design/verification.html">Acceptance requirements</a></div></article></section>
+</main>
+<footer data-workspace-footer></footer></div>
+</body></html>
+
