@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6ed">
+  <meta name="description" content="Design record, roadmap and verification checklist for Timothy Klascius’s modular six-wheel household utility rover.">
+  <title>Project Rover — Engineering notebook</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/checklist.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#overview">Skip to content</a>
+<header class="mast">
+  <div class="wrap nav">
+    <a href="#overview" class="brand"><span class="brand-mark" aria-hidden="true">R</span>Project Rover</a>
+    <nav aria-label="Project navigation"><a href="#design">Design</a><a href="#roadmap">Roadmap</a><a href="#checklist">Checklist</a><a href="#changelog">Changelog</a><a href="#documents">Documents</a></nav>
+  </div>
+</header>
+<main>
+<section class="hero wrap" id="overview" aria-labelledby="site-title">
+  <div class="hero-copy">
+    <p class="kicker"><span class="status-pin"></span> Personal senior robotics project</p>
+    <h1 id="site-title">Project<br><em>Rover</em></h1>
+    <p class="lede">A modular six-wheel utility rover for the home and workshop. Its first job is moving a tray of tools between workbenches under manual control.</p>
+    <div class="hero-actions"><a class="action" href="#roadmap">Explore the roadmap <b aria-hidden="true">↓</b></a><a class="text-link" href="#checklist">Build checklist <b aria-hidden="true">↗</b></a></div>
+  </div>
+  <figure class="hero-plate">
+    <div class="plate-head"><span>Platform concept</span><span>6 × 6 / skid steer</span></div>
+    <img class="hero-art" src="assets/rover-hero.webp" alt="Axonometric design concept with three articulated wheels per side, a removable rear cargo tray and a raised LiDAR mounting position." width="995" height="612" fetchpriority="high">
+    <figcaption><span>Fig. 01</span> Chassis and removable cargo tray</figcaption>
+  </figure>
+</section>
+<div class="status-strip"><div class="wrap strip-inner"><span><i></i> <strong>Concept and planning</strong></span><span>Owner <b>Timothy Klascius</b></span><span>Design baseline <b>Nov 30, 2026</b></span></div></div>
+
+<section id="design" class="wrap section">
+  <div class="section-intro"><div><p class="kicker"><span class="rule"></span> Engineering design</p><h2>Inside the rover</h2></div><p>Explore the proposed platform, controller split and operator interface. The drawings and display values illustrate the design.</p></div>
+  <div class="explorer">
+    <div class="selector" aria-label="Select a design view">
+      <button class="view selected" data-view="platform" type="button" aria-pressed="true"><span>01</span> Rolling platform</button>
+      <button class="view" data-view="control" type="button" aria-pressed="false"><span>02</span> Controller architecture</button>
+      <button class="view" data-view="arm" type="button" aria-pressed="false"><span>03</span> Robotic arm</button>
+      <button class="view" data-view="console" type="button" aria-pressed="false"><span>04</span> Operator console</button>
+      <button class="view" data-view="budget" type="button" aria-pressed="false"><span>05</span> Estimated budget</button>
+    </div>
+    <figure class="design-view" id="design-view"><a id="view-link" href="assets/rover-concept.png"><img id="view-image" src="assets/rover-concept.png" alt="Annotated chassis with proposed LiDAR, arm mount, cargo tray and articulated drive." loading="lazy"></a><figcaption><h3 id="view-name">Rolling platform</h3><p id="view-copy">Six driven wheels and a removable tray give the base a useful first job. Proposed wheel diameter is 8–10 in. Chassis envelope, suspension geometry and gearing await a measured load and bench trials.</p><a id="view-open" class="text-link" href="assets/rover-concept.png">Open full-size figure ↗</a></figcaption></figure>
+  </div>
+  <div class="target-band" aria-label="Preliminary untested design targets"><div><strong>10–20 <small>lb</small></strong><span>Chassis cargo target</span></div><div><strong>2–5 <small>lb</small></strong><span>Arm lift at useful reach</span></div><div><strong>5–6 <small>in</small></strong><span>Loaded curb target</span></div><p>Preliminary targets. Load, reach, terrain and configuration must accompany each test result.</p></div>
+</section>
+
+<section id="roadmap" class="road-section"><div class="wrap section">
+  <div class="section-intro"><div><p class="kicker"><span class="rule"></span> Development roadmap</p><h2>From drive to retrieval</h2></div><p>Four core phases establish the mobile manipulator. A fifth phase extends it with household sensing and automation.</p></div>
+  <ol class="phase-list">
+    <li><span class="phase-no">01</span><div><p class="phase-type">Core phase</p><h3>Manual mobility</h3><p>Drive a loaded six-wheel platform, stop locally and verify its response to link loss.</p><span class="phase-ref">M-01 · M-02 · P-01 · S-01</span></div></li>
+    <li><span class="phase-no">02</span><div><p class="phase-type">Core phase</p><h3>Autonomous navigation</h3><p>Map an indoor route, reach a named station and recover from a blockage. Validate docking and charge confirmation separately.</p><span class="phase-ref">N-01 · N-02 · D-01</span></div></li>
+    <li><span class="phase-no">03</span><div><p class="phase-type">Core phase</p><h3>Manual arm</h3><p>Pick up a known object, verify the grasp and place it in the tray. Record reach, mass and base stability.</p><span class="phase-ref">A-01 · A-02 · P-01</span></div></li>
+    <li><span class="phase-no">04</span><div><p class="phase-type">Core phase</p><h3>Autonomous manipulation</h3><p>Locate a known item, align, grasp and deliver it. A missed pickup must produce a recoverable outcome.</p><span class="phase-ref">A-03 · A-04 stretch</span></div></li>
+    <li><span class="phase-no">05</span><div><p class="phase-type">Household extension</p><h3>Home automation</h3><p>Collect room-tagged samples and send Home Assistant a clear completion, cancellation or failure for each job.</p><span class="phase-ref">E-01 · I-01</span></div></li>
+  </ol>
+</div></section>
+
+<section id="checklist" class="wrap section">
+  <div class="section-intro"><div><p class="kicker"><span class="rule"></span> Project tracker</p><h2>Build checklist</h2></div><p>Open a story to see its acceptance evidence. Edits stay in this browser until the exported checklist is committed to the repository.</p></div>
+  <div class="tracker-bar"><label for="phase-filter">Phase <select id="phase-filter"><option value="all">All phases</option><option value="1">01 · Mobility</option><option value="2">02 · Navigation</option><option value="3">03 · Manual arm</option><option value="4">04 · Manipulation</option><option value="5">05 · Automation</option></select></label><label for="status-filter">Status <select id="status-filter"><option value="all">All statuses</option><option>Ready to plan</option><option>Proposed</option><option>In progress</option><option>Verified</option></select></label><button id="export" class="light-btn" type="button">Export checklist ↓</button></div>
+  <div class="tracker-meta"><span id="count" aria-live="polite"></span><span id="storage-note" aria-live="polite"></span></div>
+  <div id="stories" class="stories"></div><noscript>Enable JavaScript to edit the checklist, or use the Product Backlog tab in the <a href="https://docs.google.com/document/d/1w5qbRtNtqgSAwaVuguq1frRnerHZ8nuziFviboPpr9M/edit">planning workbook</a>.</noscript>
+</section>
+
+<section class="records-section"><div class="wrap records-grid section">
+  <section id="changelog"><p class="kicker"><span class="rule"></span> Project history</p><h2>Changelog</h2>
+    <div class="entry"><time datetime="2026-11-30">Nov 30, 2026</time><h3>Design baseline and planning record</h3><p>Merged the two engineering sources, reconciled the 14 cost lines, mapped the COMP 490 exercises to Rover and documented 13 acceptance requirements. Added the first design review and 14-story build checklist.</p><p>Physical build and hardware tests are pending.</p></div>
+  </section>
+  <section id="documents"><p class="kicker"><span class="rule"></span> Project references</p><h2>Documents</h2>
+    <a class="doc" href="https://docs.google.com/document/d/10ysQoFftK97Vnf840fl1hXqdk8Ph-ndKSPi7lo60zaU/edit"><span><small>Google Docs</small><strong>Merged engineering design</strong></span><b aria-hidden="true">↗</b></a>
+    <a class="doc" href="https://docs.google.com/document/d/1w5qbRtNtqgSAwaVuguq1frRnerHZ8nuziFviboPpr9M/edit"><span><small>Google Docs</small><strong>Project planning workbook</strong></span><b aria-hidden="true">↗</b></a>
+    <a class="doc" href="https://docs.google.com/presentation/d/1GXvwquYmXJPsWTu5CUfal2VZTSiy6iWHQ_la8ON1v-w/edit"><span><small>Google Slides</small><strong>Project Rover design review</strong></span><b aria-hidden="true">↗</b></a>
+    <a class="doc" href="assets/merged-rover-design.pdf"><span><small>PDF · Included with the site</small><strong>Engineering design snapshot</strong></span><b aria-hidden="true">↓</b></a>
+    <a class="doc" href="assets/rover-planning-workbook.pdf"><span><small>PDF · Included with the site</small><strong>Planning workbook snapshot</strong></span><b aria-hidden="true">↓</b></a>
+    <a class="doc" href="assets/rover-design-review.pdf"><span><small>PDF · Included with the site</small><strong>Design review slide snapshot</strong></span><b aria-hidden="true">↓</b></a>
+  </section>
+</div></section>
+</main>
+<footer><div class="wrap footer"><span>Project Rover <i>/</i> Timothy Klascius</span><a href="#overview">Back to overview ↑</a></div></footer>
+</body>
+</html>
