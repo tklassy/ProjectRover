@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-HOMES = ("index.html", "design.html", "roadmap.html", "checklist.html", "changelog.html", "documents.html")
+HOMES = ("index.html", "design.html", "roadmap.html", "checklist.html", "changelog.html", "documents.html", "suggestions.html")
 # Common workshop terms that do not appear in some formal chapter titles.
 ALIASES = {
     "design.html": "figure gallery rolling platform robotic arm controller architecture operator console budget chassis layout power distribution docking interface task engine",
@@ -153,10 +153,6 @@ def build():
         result.append(record(f"{story['id']} · {story['title']}", "To-do", "Build checklist",
                              f"checklist.html#story-{story['id']}", story["outcome"],
                              " ".join([story["title"], story["outcome"], story["acceptance"]])))
-    # The private suggestion interface has a public directory entry only.
-    # Never crawl its body, storage, submitted text or external services.
-    result.append(record("Suggestions", "Workspace", "", "suggestions.html",
-                         "Send Tim a project idea, find the dated submission log and reviewed suggestions, or open the encrypted notes and owner inbox."))
     urls = [item["url"] for item in result]
     if len(urls) != len(set(urls)):
         raise ValueError("Multiple search records point to the same destination")

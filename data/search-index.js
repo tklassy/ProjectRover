@@ -8,6 +8,22 @@ window.ROVER_SEARCH = [
     "terms": ""
   },
   {
+    "title": "Vibe Coding Development Notice",
+    "area": "Workspace",
+    "page": "Project Rover",
+    "url": "index.html#development-notice",
+    "summary": "Approximately 95% of the code for this website was developed with AI assistance. AI tools are used throughout development to generate, troubleshoot, explain, refactor, and document code as the project evolves.",
+    "terms": "approximately 95 of the code for this website was developed with ai assistance tools are used throughout development to generate troubleshoot explain refactor and document as project evolves"
+  },
+  {
+    "title": "Purpose of the Project",
+    "area": "Workspace",
+    "page": "Project Rover",
+    "url": "index.html#project-purpose",
+    "summary": "The purpose of Project Rover is to learn robotics by designing, building, and testing a six-wheel utility rover. The project combines hands-on work in mechanical design, electronics, and embedded programming…",
+    "terms": "the purpose of project rover is to learn robotics by designing building and testing a six-wheel utility combines hands-on work in mechanical design electronics embedded programming with ai-assisted research troubleshooting bench tests will guide each stage build"
+  },
+  {
     "title": "Design gallery",
     "area": "Design",
     "page": "",
@@ -44,8 +60,8 @@ window.ROVER_SEARCH = [
     "area": "Workspace",
     "page": "Changelog",
     "url": "changelog.html#changes-2026-11-30",
-    "summary": "Added Tim’s estimate of AI assistance for the website’s code to every page. The notice explains how Tim uses AI while learning robotics and how he will verify results with measurements and bench tests.",
-    "terms": "added tim s estimate of ai assistance for the website code to every page notice explains how uses while learning robotics and he will verify results with measurements bench tests read development moved complete engineering design planning records 18-slide review into linked webpages is now working source each a searchable directory connected decisions risk verification proposed sprints organized build to-do list by date form new tasks acceptance criteria existing build-story ids browser drafts carry forward suggestions ideas before they enter plan handbook introduced multipage layout course sites rounded pastel styling objective replaced prospective retrospective entries sprint updated presentation accordingly restored top-down chassis power distribution dock interface task-engine drawings their assumptions figure gallery merged two designs reconciled 14 historical cost lines documented 13 requirements prepared initial backlog stories hardware fabrication testing were pending component budget"
+    "summary": "Moved the development notice and project purpose below the homepage introduction. The footer now shows the project credit and repository link. Suggestions go directly to public GitHub issues.",
+    "terms": "moved the development notice and project purpose below homepage introduction footer now shows credit repository link suggestions go directly to public github issues read complete engineering design planning records 18-slide review into linked webpages website is working source for each added a searchable page directory connected decisions risk verification proposed sprints organized build to-do list by date form new tasks with acceptance criteria existing build-story ids browser drafts carry forward handbook introduced multipage layout course sites rounded pastel styling learning objective replaced prospective retrospective entries sprint plan updated presentation accordingly restored top-down chassis power distribution dock interface task-engine drawings their assumptions figure gallery merged two designs reconciled 14 historical cost lines documented 13 requirements prepared initial backlog of stories hardware fabrication testing were pending component budget"
   },
   {
     "title": "Page directory",
@@ -60,8 +76,8 @@ window.ROVER_SEARCH = [
     "area": "Workspace",
     "page": "Page directory",
     "url": "documents.html#work",
-    "summary": "Workspace overview Dated to-do list Development roadmap Suggestions inbox Dated changelog Design review and speaker notes",
-    "terms": "workspace overview dated to-do list development roadmap suggestions inbox changelog design review and speaker notes"
+    "summary": "Workspace overview Dated to-do list Development roadmap Project suggestions Dated changelog Design review and speaker notes",
+    "terms": "workspace overview dated to-do list development roadmap project suggestions changelog design review and speaker notes"
   },
   {
     "title": "Engineering design",
@@ -102,6 +118,14 @@ window.ROVER_SEARCH = [
     "url": "documents.html#print-editions",
     "summary": "Engineering design handbook (PDF) Planning workbook (PDF) Design review presentation (PDF)",
     "terms": "engineering design handbook pdf planning workbook review presentation"
+  },
+  {
+    "title": "Suggestions",
+    "area": "Workspace",
+    "page": "",
+    "url": "suggestions.html",
+    "summary": "Share design ideas and propose tests for Project Rover through public GitHub issues.",
+    "terms": ""
   },
   {
     "title": "Cost and procurement",
@@ -612,8 +636,8 @@ window.ROVER_SEARCH = [
     "area": "Planning",
     "page": "Engineering decision log",
     "url": "planning/engineering-decisions.html#decisions-carried-into-the-merged-design",
-    "summary": "Decision Baseline What would reopen it Project scope Personal household/workshop rover with six powered wheels and removable cargo. A change to the actual household job, operating area or load. Milestone…",
-    "terms": "decision baseline what would reopen it project scope personal household workshop rover with six powered wheels and removable cargo a change to the actual job operating area or load milestone sequence manual base navigation arm autonomous manipulation automation follows as an extension evidence that prerequisite needs revision each gate remains independently testable payload obstacle goals 10 20 lb on chassis 2 5 at useful reach 6 in curb target measured mass geometry traction stability warrants revising heavy handling forklift mast large totes van loading wheelchair-class drive were retired from this separate new requirements review"
+    "summary": "Decision Baseline What would reopen it Project scope Household/workshop rover with six powered wheels and removable cargo. A change to the actual household job, operating area or load. Milestone sequence…",
+    "terms": "decision baseline what would reopen it project scope household workshop rover with six powered wheels and removable cargo a change to the actual job operating area or load milestone sequence manual base navigation arm autonomous manipulation automation follows as an extension evidence that prerequisite needs revision each gate remains independently testable payload obstacle goals 10 20 lb on chassis 2 5 at useful reach 6 in curb target measured mass geometry traction stability warrants revising heavy handling forklift mast large totes van loading wheelchair-class drive were retired from this separate new requirements review"
   },
   {
     "title": "Decisions needed before buying the drivetrain",
@@ -732,8 +756,8 @@ window.ROVER_SEARCH = [
     "area": "Planning",
     "page": "Presentation preparation",
     "url": "planning/presentation-preparation.html#review-outline-and-evidence-checklist",
-    "summary": "Segment Evidence to put on screen Speaker cue 1 · Opening and owner Concept image, personal project title and Tim’s role. Start with the bench-to-bench tray trip. 2 · Problem and users SCQA statement, compact…",
-    "terms": "segment evidence to put on screen speaker cue 1 opening and owner concept image personal project title tim s role start with the bench-to-bench tray trip 2 problem users scqa statement compact synthetic profile manual journey explain how a different persona changes priority of telemetry or sensing 3 scope design four core stages household extension controller architecture preliminary targets describe what first base can prove why large totes were removed 4 management artifacts readable captures actual backlog board raci ownership rice risk register trace b02 b03 m-01 s-01 discuss one high its next test 5 poc status dated bench when available otherwise clearly marked planned setup run card successful would justify scaling from wheel side 6 close questions decisions procurement gate expected at review ask which operating condition must represent"
+    "summary": "Segment Evidence to put on screen Speaker cue 1 · Opening and owner Concept image, project title and Tim’s role. Start with the bench-to-bench tray trip. 2 · Problem and users SCQA statement, compact synthetic…",
+    "terms": "segment evidence to put on screen speaker cue 1 opening and owner concept image project title tim s role start with the bench-to-bench tray trip 2 problem users scqa statement compact synthetic profile manual journey explain how a different persona changes priority of telemetry or sensing 3 scope design four core stages household extension controller architecture preliminary targets describe what first base can prove why large totes were removed 4 management artifacts readable captures actual backlog board raci ownership rice risk register trace b02 b03 m-01 s-01 discuss one high its next test 5 poc status dated bench when available otherwise clearly marked planned setup run card successful would justify scaling from wheel side 6 close questions decisions procurement gate expected at review ask which operating condition must represent"
   },
   {
     "title": "Preparation tasks and usable substitutes",
@@ -948,8 +972,8 @@ window.ROVER_SEARCH = [
     "area": "Planning",
     "page": "Project deliverables",
     "url": "planning/project-deliverables.html#project-rover-planning-record",
-    "summary": "Tim | Personal senior robotics project | November 30, 2026",
-    "terms": "tim personal senior robotics project november 30 2026 the first useful result is a six-wheel rover that can drive across room and stop on command its local controller must also it if control link drops removable tray gives platform job before has map or an arm planning workspace turns engineering design into stories decisions tests use as build proceeds"
+    "summary": "Tim | Senior robotics project | November 30, 2026",
+    "terms": "tim senior robotics project november 30 2026 the first useful result is a six-wheel rover that can drive across room and stop on command its local controller must also it if control link drops removable tray gives platform job before has map or an arm planning workspace turns engineering design into stories decisions tests use as build proceeds"
   },
   {
     "title": "What each deliverable answers",
@@ -965,7 +989,7 @@ window.ROVER_SEARCH = [
     "page": "Project deliverables",
     "url": "planning/project-deliverables.html#status-rules",
     "summary": "Documented means the decision or plan appears in a source. Proposed means the owner still has to choose or validate it. Demonstrated requires a dated configuration, a test record and an observed result. The…",
-    "terms": "documented means the decision or plan appears in a source proposed owner still has to choose validate it demonstrated requires dated configuration test record and an observed result engineering sources contain no physical results tim owns this personal robotics project sprints lays out first build sequence rover sprint started hardware when trial provides evidence"
+    "terms": "documented means the decision or plan appears in a source proposed owner still has to choose validate it demonstrated requires dated configuration test record and an observed result engineering sources contain no physical results tim is project sprints lays out first build sequence rover sprint started hardware when trial provides evidence"
   },
   {
     "title": "Project proposals",
@@ -1180,8 +1204,8 @@ window.ROVER_SEARCH = [
     "area": "Planning",
     "page": "RACI proposals",
     "url": "planning/raci-proposals.html#three-ways-to-assign-responsibility",
-    "summary": "Option Benefit Problem on a personal project By discipline or strength Keeps mechanical, electrical, firmware and UX decisions visible. Separate discipline columns can misleadingly imply four people or…",
-    "terms": "option benefit problem on a personal project by discipline or strength keeps mechanical electrical firmware and ux decisions visible separate columns can misleadingly imply four people duplicate accountability short planning cycle one owner picks the next evidence-producing task limits work in progress short-lived tasks obscure who owns long-term behavior at an interface product epic mobility power navigation docking arm sensing integration retain stable owners across revisions needs backlog to track smaller packages dependencies"
+    "summary": "Option Benefit Constraint for one project owner By discipline or strength Keeps mechanical, electrical, firmware and UX decisions visible. Separate discipline columns can misleadingly imply four people or…",
+    "terms": "option benefit constraint for one project owner by discipline or strength keeps mechanical electrical firmware and ux decisions visible separate columns can misleadingly imply four people duplicate accountability short planning cycle picks the next evidence-producing task limits work in progress short-lived tasks obscure who owns long-term behavior at an interface product epic mobility power navigation docking arm sensing integration retain stable owners across revisions needs a backlog to track smaller packages dependencies"
   },
   {
     "title": "Selected arrangement",
@@ -1348,8 +1372,8 @@ window.ROVER_SEARCH = [
     "area": "Planning",
     "page": "RICE prioritization",
     "url": "planning/rice-prioritization.html#a-reach-measure-that-fits-one-rover",
-    "summary": "RICE score = reach × impact × confidence ÷ effort. For a personal robot, reach is the number of sessions expected to benefit in a hypothetical set of 12 mixed-use sessions once the capability exists. This is a…",
-    "terms": "rice score reach impact confidence effort for a personal robot is the number of sessions expected to benefit in hypothetical set 12 mixed-use once capability exists this scenario assumption not an observed usage count incremental full-time-equivalent person-weeks after prerequisites it does establish delivery date anchors are 3 major 2 high 1 medium 0.5 low and 0.25 minimal planning estimate compares optional investment independent stop stale-command response release gates even if future"
+    "summary": "RICE score = reach × impact × confidence ÷ effort. For Rover, reach is the number of sessions expected to benefit in a hypothetical set of 12 mixed-use sessions once the capability exists. This is a scenario…",
+    "terms": "rice score reach impact confidence effort for rover is the number of sessions expected to benefit in a hypothetical set 12 mixed-use once capability exists this scenario assumption not an observed usage count incremental full-time-equivalent person-weeks after prerequisites it does establish delivery date anchors are 3 major 2 high 1 medium 0.5 low and 0.25 minimal planning estimate compares optional investment independent stop stale-command response release gates even if future"
   },
   {
     "title": "Ranked scenario estimates",
@@ -1524,8 +1548,8 @@ window.ROVER_SEARCH = [
     "area": "Planning",
     "page": "Synthetic personas",
     "url": "planning/synthetic-personas.html#four-hypothetical-users",
-    "summary": "These fictional profiles express different operating needs for the same personal rover. They are assumptions for product design. No interview, endorsement or user test is represented.",
-    "terms": "these fictional profiles express different operating needs for the same personal rover they are assumptions product design no interview endorsement or user test is represented"
+    "summary": "These fictional profiles express different operating needs for the same rover. They are assumptions for product design. No interview, endorsement or user test is represented.",
+    "terms": "these fictional profiles express different operating needs for the same rover they are assumptions product design no interview endorsement or user test is represented"
   },
   {
     "title": "Profiles and stories",
@@ -1596,8 +1620,8 @@ window.ROVER_SEARCH = [
     "area": "Presentation",
     "page": "Slide 1",
     "url": "presentation/index.html#slide-1",
-    "summary": "Tim Autonomous 6×6 utility rover Personal senior robotics project Proposed rover layout",
-    "terms": "tim autonomous 6 utility rover personal senior robotics project proposed layout"
+    "summary": "Tim Autonomous 6×6 utility rover Senior robotics project Proposed rover layout",
+    "terms": "tim autonomous 6 utility rover senior robotics project proposed layout"
   },
   {
     "title": "A toolbox that can come to the workshop",
@@ -1846,13 +1870,5 @@ window.ROVER_SEARCH = [
     "url": "checklist.html#story-B14",
     "summary": "Request a job and see its actual outcome.",
     "terms": "report a home assistant job request and see its actual outcome define result events exercise success blocked cancel flows save matching ids notifications i-01"
-  },
-  {
-    "title": "Suggestions",
-    "area": "Workspace",
-    "page": "",
-    "url": "suggestions.html",
-    "summary": "Send Tim a project idea, find the dated submission log and reviewed suggestions, or open the encrypted notes and owner inbox.",
-    "terms": ""
   }
 ];

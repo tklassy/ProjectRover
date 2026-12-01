@@ -50,35 +50,8 @@
     header.append(bar, navigation);
   }
   if (footer && !footer.children.length) {
-    const notices = document.createElement("div");
-    notices.className = "notices";
-    footer.id = "development-notice";
-    const noticeText = [
-      ["ai-notice", "Vibe Coding Development Notice", "I estimate that about 95% of this website’s code was vibe coded with AI. I also use AI to draft documentation, explain unfamiliar code, and work through bugs."],
-      ["purpose-notice", "Purpose of the Project", "My goal is to learn robotics through hands-on work and AI-assisted development. I’ll design, build, and test Rover myself, use AI to explore options, and verify the results with measurements and bench tests."]
-    ];
-    for (const [type, heading, copy] of noticeText) {
-      const notice = document.createElement("section");
-      notice.className = "notice " + type;
-      const title = document.createElement("h2");
-      title.textContent = heading;
-      const paragraph = document.createElement("p");
-      paragraph.textContent = copy;
-      notice.append(title, paragraph);
-      notices.append(notice);
-    }
-    const meta = document.createElement("div");
-    meta.className = "footer-meta";
-    const byline = document.createElement("div");
-    const name = document.createElement("strong");
-    name.textContent = "Project Rover";
-    const owner = document.createElement("span");
-    owner.textContent = "Tim · Personal senior robotics project";
-    byline.append(name, owner);
-    const links = document.createElement("div");
-    links.className = "footer-links";
-    links.append(link(root + "documents.html", "Page directory"), link("https://github.com/tklassy/ProjectRover", "GitHub repository"));
-    meta.append(byline, links);
-    footer.append(notices, meta);
+    const byline = document.createElement("span");
+    byline.textContent = "Tim · 2026 Senior Robotics Project";
+    footer.append(byline, link("https://github.com/tklassy/ProjectRover", "GitHub repository"));
   }
 })();
