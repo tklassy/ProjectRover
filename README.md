@@ -1,6 +1,6 @@
 Live Page:
 
-https://tklassy.github.io/ProjectRover/#changelog
+https://tklassy.github.io/ProjectRover
 
 Github Repo:
 
