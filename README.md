@@ -1,3 +1,11 @@
+Live Page:
+
+https://tklassy.github.io/ProjectRover/#changelog
+
+Github Repo:
+
+https://github.com/tklassy/ProjectRover/
+
 # Project Rover
 
 A personal senior robotics project by Timothy Klascius. The first useful machine is a manually driven six-wheel cargo rover. The site collects the engineering design, phased roadmap, verification checklist, planning workbook, design review and dated changelog.
