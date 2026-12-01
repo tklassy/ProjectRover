@@ -21,7 +21,7 @@ The 14 stories in `data/checklist.js` are the shared version of the build checkl
 1. Open a story under **Build checklist** and update its status. Enter a dated evidence reference before marking the story verified.
 2. Choose **Save in this browser**. The draft is local to this browser and website address.
 3. Choose **Export checklist**, inspect the resulting `checklist.js`, and replace `data/checklist.js` with the reviewed copy. Commit the change with the supporting test reference. If someone else edited the source since you opened it, merge the changes by story ID before committing.
-4. Add a dated entry to the changelog in `index.html` when a design decision, verified result or milestone changes. Update a PDF snapshot when a new baseline is adopted.
+4. Add a dated entry to `changelog.html` when a design decision, verified result or milestone changes. Update the corresponding PDF after changing an editable project document.
 
 The release contains planning evidence only. The first engineering test is one restrained drive wheel with encoder feedback, current measurements and a controlled command-loss stop.
 
@@ -29,8 +29,14 @@ The release contains planning evidence only. The first engineering test is one r
 
 | Path | Purpose |
 | --- | --- |
-| `index.html`, `styles.css`, `site.js` | Responsive notebook and interactive tracker |
+| `index.html` | Project overview, AI development notice and learning objective |
+| `design.html`, `gallery.js` | Interactive gallery of nine design figures and concept views |
+| `roadmap.html` | Four proposed core phases, the household extension and acceptance evidence |
+| `checklist.html`, `site.js` | Interactive build tracker |
+| `changelog.html` | Dated revisions to the project record |
+| `documents.html` | Current Google design, planning workbook, slides and PDF snapshots |
+| `styles.css`, `redirect.js` | Shared styling and compatibility with earlier homepage bookmarks |
 | `data/checklist.js` | Versioned backlog and acceptance evidence |
 | `assets/` | Project illustrations, operator mockup and three reference PDFs |
 
-The website is prepared for owner-controlled publication from the repository root. This source does not enable a hosting service or change access to the Google files.
+The [merged design Google Doc](https://docs.google.com/document/d/10ysQoFftK97Vnf840fl1hXqdk8Ph-ndKSPi7lo60zaU/edit) is the current engineering design. The bundled editions in `assets/` are printable snapshots. Existing Google sharing and GitHub Pages settings are managed separately.

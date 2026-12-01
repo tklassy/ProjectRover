@@ -1,31 +1,5 @@
 "use strict";
 
-const views = {
-  platform: ["Rolling platform", "rover-concept.png", "Annotated chassis with LiDAR position, arm mount, cargo tray and articulated drive.", "Six driven wheels and a removable tray give the base a useful first job. Proposed wheel diameter is 8–10 in. Chassis envelope, suspension geometry and gearing await a measured load and bench trials."],
-  control: ["Controller architecture", "control-architecture.png", "Architecture drawing separating high-level planning from local embedded control.", "The proposed Raspberry Pi 5 handles mapping, perception and task state. The ESP32 handles encoder feedback, drive regulation and local faults. The rover should stop locally if fresh commands stop arriving."],
-  arm: ["Robotic arm", "arm-concept.png", "Illustrative articulated arm with gripper, wrist camera and optional vertical travel.", "Manual pickups at a known station come before autonomous retrieval. Evaluate a padded gripper with object mass, reach, pose and base stability recorded together."],
-  console: ["Operator console", "operator-console.png", "Proposed operator console layout with sample status and controls.", "The console would expose manual drive, job state, telemetry and a reason for any stop. The displayed values illustrate the interface. Physical telemetry is pending."],
-  budget: ["Estimated budget", "budget-ranges.png", "Chart showing historical low and high estimated costs grouped by subsystem.", "The 14 historical line items total $1,200–$2,230 for the full concept. The estimate assumes existing Ryobi batteries and a 3D printer. A dated Phase 1 bill of materials and one-wheel bench decision come before a full drivetrain purchase."]
-};
-
-document.querySelectorAll("[data-view]").forEach(button => {
-  button.addEventListener("click", () => {
-    const [name, file, alt, copy] = views[button.dataset.view];
-    const source = "assets/" + file;
-    document.querySelectorAll("[data-view]").forEach(item => {
-      item.classList.toggle("selected", item === button);
-      item.setAttribute("aria-pressed", String(item === button));
-    });
-    const image = document.querySelector("#view-image");
-    image.src = source;
-    image.alt = alt;
-    document.querySelector("#view-name").textContent = name;
-    document.querySelector("#view-copy").textContent = copy;
-    document.querySelector("#view-link").href = source;
-    document.querySelector("#view-open").href = source;
-  });
-});
-
 const allowed = ["Ready to plan", "Proposed", "In progress", "Verified"];
 const storageKey = "project-rover-checklist-v1";
 const phaseFilter = document.querySelector("#phase-filter");
@@ -151,3 +125,15 @@ document.querySelector("#export").addEventListener("click", () => {
 });
 
 render();
+
+function openStoryFromLink() {
+  const match = /^#story-(B\d{2})$/.exec(location.hash);
+  if (!match) return;
+  const story = document.getElementById("story-" + match[1]);
+  if (story) {
+    story.open = true;
+    story.scrollIntoView();
+  }
+}
+openStoryFromLink();
+window.addEventListener("hashchange", openStoryFromLink);

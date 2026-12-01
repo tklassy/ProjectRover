@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#b8c4a9"><meta name="description" content="Rover&#x27;s engineering design, system figures, target loads and canonical design document.">
+<title>Design | Project Rover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Serif:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="styles.css" rel="stylesheet"><script src="gallery.js" defer></script>
+</head>
+<body><a class="skip" href="#main-content">Skip to content</a>
+<div class="site-shell"><header class="masthead">
+<a href="index.html" class="brand"><span class="rover-symbol" aria-hidden="true"><svg viewBox="0 0 46 30" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="m4 16 6-7h17l5 5h9v6h-3M6 20H3v-4m14 4h3m8 0h3M19 9V5h5"/><circle cx="11" cy="20" r="4"/><circle cx="24" cy="20" r="4"/><circle cx="35" cy="20" r="4"/></svg></span>Project Rover</a>
+<span class="owner">Timothy Klascius</span></header>
+<nav class="site-nav" aria-label="Project navigation"><a href="index.html">Overview</a><a href="design.html" aria-current="page">Design</a><a href="roadmap.html">Roadmap</a><a href="checklist.html">Checklist</a><a href="changelog.html">Changelog</a><a href="documents.html">Documents</a></nav>
+<main id="main-content"><header class="page-intro"><div class="title-line"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7l8-4 8 4-8 4-8-4Zm0 5 8 4 8-4M4 17l8 4 8-4"/></svg><h1>Engineering design</h1></div><p>The removable tray gives the rover an immediate job. These figures show how the base, controllers and future arm fit together.</p></header>
+<section class="panel gallery-panel"><h2>Design gallery</h2><div class="explorer">
+    <div class="selector" aria-label="Select a design view">
+      <button class="view selected" data-view="platform" type="button" aria-pressed="true"><span>01</span> Rolling platform</button>
+      <button class="view" data-view="control" type="button" aria-pressed="false"><span>02</span> Controller architecture</button>
+      <button class="view" data-view="arm" type="button" aria-pressed="false"><span>03</span> Robotic arm</button>
+      <button class="view" data-view="console" type="button" aria-pressed="false"><span>04</span> Operator console</button>
+      <button class="view" data-view="budget" type="button" aria-pressed="false"><span>05</span> Estimated budget</button>
+    <button class="view" data-view="layout" type="button" aria-pressed="false"><span>06</span> Chassis layout</button><button class="view" data-view="power" type="button" aria-pressed="false"><span>07</span> Power distribution</button><button class="view" data-view="dock" type="button" aria-pressed="false"><span>08</span> Docking interface</button><button class="view" data-view="tasks" type="button" aria-pressed="false"><span>09</span> Task engine</button></div>
+    <figure class="design-view" id="design-view"><a id="view-link" href="assets/rover-concept.png"><img id="view-image" src="assets/rover-concept.png" alt="Annotated chassis with proposed LiDAR, arm mount, cargo tray and articulated drive." loading="lazy"></a><figcaption><h3 id="view-name">Rolling platform</h3><p id="view-copy">Six driven wheels and a removable tray give the base a useful first job. Proposed wheel diameter is 8–10 in. Chassis envelope, suspension geometry and gearing await a measured load and bench trials.</p><a id="view-open" class="text-link" href="assets/rover-concept.png">Open full-size figure ↗</a></figcaption></figure>
+  </div></section>
+<section class="panel"><h2>Preliminary design targets</h2><div class="target-band" aria-label="Preliminary untested design targets"><div><strong>10–20 <small>lb</small></strong><span>Chassis cargo target</span></div><div><strong>2–5 <small>lb</small></strong><span>Arm lift at useful reach</span></div><div><strong>5–6 <small>in</small></strong><span>Loaded curb target</span></div><p>Preliminary targets. Load, reach, terrain and configuration must accompany each test result.</p></div></section>
+<section class="source-callout"><div><h2>Current design document</h2><p>The merged Google Doc is the working engineering design. It holds the component comparisons, trade-offs, verification requirements and open decisions.</p></div><a class="primary" href="https://docs.google.com/document/d/10ysQoFftK97Vnf840fl1hXqdk8Ph-ndKSPi7lo60zaU/edit">Open Google Doc <span aria-hidden="true">↗</span></a></section></main>
+<footer><div><strong>Project Rover</strong><span>Personal senior robotics project</span></div><div><a href="index.html#development-notice">AI development notice</a><a href="https://github.com/tklassy/ProjectRover">GitHub repository <span aria-hidden="true">↗</span></a></div></footer>
+</div></body></html>
